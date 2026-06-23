@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Namaz Vakti - Gizlilik Politikası & Kullanım Koşulları</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0c1412;
+            --card-bg: #14211e;
+            --text-primary: #e6e0d4;
+            --text-secondary: #a3b3af;
+            --accent: #1ebd9b;
+            --accent-hover: #179b7f;
+            --border-color: rgba(30, 189, 155, 0.15);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .logo-container {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #14211e, #0c1412);
+            border: 2px solid var(--accent);
+            border-radius: 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 8px 24px rgba(30, 189, 155, 0.15);
+        }
+
+        .logo-icon {
+            font-size: 40px;
+            color: var(--accent);
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            background: linear-gradient(to right, #ffffff, #1ebd9b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 16px;
+        }
+
+        .language-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .lang-btn {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 8px 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-family: 'Outfit', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background-color: var(--accent);
+            color: #0c1412;
+            border-color: var(--accent);
+        }
+
+        .lang-btn:hover:not(.active) {
+            border-color: var(--accent);
+            background-color: rgba(30, 189, 155, 0.05);
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 6px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        ul {
+            list-style-type: none;
+            margin-bottom: 16px;
+            padding-left: 8px;
+        }
+
+        li {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: var(--text-secondary);
+            font-size: 13px;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <span class="logo-icon">🌙</span>
+            </div>
+            <h1>Namaz Vakti</h1>
+            <p class="subtitle">Gizlilik Politikası & Kullanım Koşulları</p>
+        </header>
+
+        <div class="language-switcher">
+            <button class="lang-btn active" id="btn-tr" onclick="setLanguage('tr')">Türkçe</button>
+            <button class="lang-btn" id="btn-en" onclick="setLanguage('en')">English</button>
+        </div>
+
+        <!-- TURKISH CONTENT -->
+        <div id="content-tr" class="card">
+            <h2>1. Gizlilik Politikası</h2>
+            <p>Namaz Vakti uygulaması, kullanıcılarının gizliliğine son derece önem verir. Uygulamamızı kullanırken verilerinizin nasıl işlendiği aşağıda açıklanmıştır:</p>
+            <ul>
+                <li><strong>Cihazda Saklanan Veriler:</strong> Seçtiğiniz konum, bildirim ve alarm tercihleri (alarm dakikası vb.) ve yasal onay bilgileriniz tamamen cihazınızın yerel hafızasında saklanır.</li>
+                <li><strong>İnternet Bağlantısı:</strong> Uygulama, namaz vakitlerini güncel olarak çekmek için internet bağlantısını kullanır.</li>
+                <li><strong>Konum Bilgisi (GPS):</strong> Kıble yönünüzü bulabilmeniz için kıble ekranında cihazınızın GPS konumunu kullanma seçeneği sunulur. Bu konum bilgisi tamamen cihaz içinde işlenir; herhangi bir uzak sunucuya, hesaba veya üçüncü tarafa gönderilmez.</li>
+                <li><strong>Reklamlar ve Tanımlayıcılar:</strong> Uygulama içerisinde reklam gösterimi amacıyla Google Mobile Ads (AdMob) kütüphanesi bulunmaktadır. Reklam servisleri, cihaz ve reklam kimliklerini kendi gizlilik politikaları doğrultusunda işleyebilir.</li>
+                <li><strong>Kişisel Veriler:</strong> Uygulamamızda hesap oluşturma, e-posta, telefon numarası veya benzeri hiçbir hassas kişisel veri toplama akışı bulunmamaktadır.</li>
+            </ul>
+
+            <h2>2. Kullanım Koşulları</h2>
+            <p>Uygulamayı kullanarak aşağıdaki koşulları kabul etmiş sayılırsınız:</p>
+            <ul>
+                <li><strong>Hizmet Amacı:</strong> Namaz Vakti uygulaması, bilgilendirme amacıyla namaz vakitlerini gösterir ve tercihlerinize göre bildirimler planlar.</li>
+                <li><strong>Veri Kaynağı Sorumluluğu:</strong> Vakitler üçüncü taraf bir veri kaynağından (AlAdhan API) alınmakta ve cihazınızda önbelleğe alınmaktadır. Veri kaynağındaki olası gecikmelerden, kesintilerden veya hesaplama farklılıklarından uygulamamız sorumlu tutulamaz. Kritik durumlarda resmi yerel kaynakları kontrol etmeniz önerilir.</li>
+                <li><strong>Bildirimlerin Çalışması:</strong> Bildirimler ve alarmlar; cihaz izinlerine, pil optimizasyonu ayarlarına, Rahatsız Etmeyin (DND) moduna ve Android bildirim kanalı ayarlarına bağlı olarak değişiklik gösterebilir. Uygulamanın düzgün bildirim gönderebilmesi için gerekli izinlerin verilmesi kullanıcının sorumluluğundadır.</li>
+            </ul>
+        </div>
+
+        <!-- ENGLISH CONTENT -->
+        <div id="content-en" class="card hidden">
+            <h2>1. Privacy Policy</h2>
+            <p>Namaz Vakti application highly values the privacy of its users. The details regarding how your data is processed when using our application are provided below:</p>
+            <ul>
+                <li><strong>Data Stored on Device:</strong> Your selected location, notification and alarm preferences (alarm minutes, etc.), and legal consent statuses are stored entirely in your device's local memory.</li>
+                <li><strong>Internet Connection:</strong> The app uses an internet connection to fetch the latest prayer times dynamically.</li>
+                <li><strong>Location Information (GPS):</strong> To help you find the Qibla direction, the Qibla screen offers the option to use your device's GPS location. This location data is processed entirely on your device and is never sent to any remote server, account, or third party.</li>
+                <li><strong>Ads and Identifiers:</strong> The Google Mobile Ads (AdMob) library is integrated into the app to display advertisements. Ad services may process device and advertising identifiers according to their own privacy policies.</li>
+                <li><strong>Personal Data:</strong> This version of the app does not feature account creation, phone number, email, or any sensitive personal data collection flows.</li>
+            </ul>
+
+            <h2>2. Terms of Use</h2>
+            <p>By using the application, you agree to the following terms:</p>
+            <ul>
+                <li><strong>Purpose of Service:</strong> Namaz Vakti shows prayer times for informational purposes and schedules notifications based on your personal preferences.</li>
+                <li><strong>Data Source Disclaimer:</strong> Prayer times are fetched from a third-party data source (AlAdhan API) and cached on your device. Our app is not responsible for potential delays, outages, or calculation differences from the data source. It is recommended to check official local sources for critical situations.</li>
+                <li><strong>Notification Behavior:</strong> Notifications and alarms depend on device permissions, battery optimization settings, Do Not Disturb (DND) mode, and Android notification channel configurations. Providing the necessary permissions for the app to function properly is the user's responsibility.</li>
+            </ul>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Namaz Vakti. Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+
+    <script>
+        function setLanguage(lang) {
+            const trBtn = document.getElementById('btn-tr');
+            const enBtn = document.getElementById('btn-en');
+            const trContent = document.getElementById('content-tr');
+            const enContent = document.getElementById('content-en');
+
+            if (lang === 'tr') {
+                trBtn.classList.add('active');
+                enBtn.classList.remove('active');
+                trContent.classList.remove('hidden');
+                enContent.classList.add('hidden');
+            } else {
+                enBtn.classList.add('active');
+                trBtn.classList.remove('active');
+                enContent.classList.remove('hidden');
+                trContent.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
